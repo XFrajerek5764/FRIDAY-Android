@@ -31,7 +31,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
     private val green = Color.rgb(76, 230, 165)
 
     // Wpisz IPv4 komputera z ipconfig.
-    private val pcIp = "192.168.1.100"
+    private val pcIp = "192.168.88.17"
     private val bridgePort = 8765
 
     private lateinit var tts: TextToSpeech
