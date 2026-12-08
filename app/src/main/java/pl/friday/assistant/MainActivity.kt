@@ -32,7 +32,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
     private val green = Color.rgb(85, 230, 165)
 
     // Enter the Windows PC's LAN IPv4 address here, e.g. 192.168.1.25
-    private val pcIp = "192.168.1.100"
+    private val pcIp = "192.168.88.17"
     private val bridgePort = 8765
 
     private lateinit var tts: TextToSpeech
