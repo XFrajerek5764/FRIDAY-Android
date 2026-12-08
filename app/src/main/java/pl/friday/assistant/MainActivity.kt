@@ -237,7 +237,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
             setHintTextColor(muted)
             setTextColor(pale)
             textSize = 14f
-            singleLine = false
+            setSingleLine(false)
             maxLines = 3
             imeOptions = EditorInfo.IME_ACTION_SEND
             setPadding(dp(14), dp(12), dp(14), dp(12))
